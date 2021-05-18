@@ -2,7 +2,7 @@
 
 Name:           libdazzle
 Version:        3.28.5
-Release:        1%{?dist}
+Release:        2%{?dist}
 Summary:        Experimental new features for GTK+ and GLib
 
 License:        GPLv3+
@@ -83,6 +83,10 @@ dbus-run-session -- xvfb-run -w 10 ninja test %{__ninja_common_opts} -C %{_vpath
 
 
 %changelog
+* Mon Feb 01 2021 Kalev Lember <klember@redhat.com> - 3.28.5-2
+- Rebuild to ship libdazzle-devel in CRB
+- Resolves: #1919429
+
 * Sat Jul 28 2018 Kalev Lember <klember@redhat.com> - 3.28.5-1
 - Update to 3.28.5
 
